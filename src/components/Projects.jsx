@@ -17,8 +17,8 @@ const projects = [
       "Nginx"
     ],
 
-    github:"#",
-    live:"#"
+    github:"https://github.com/nsrathour/Discussion-App",
+    live:"http://13.48.44.230/"
   },
 
 
@@ -36,8 +36,8 @@ const projects = [
       "Clerk"
     ],
 
-    github:"#",
-    live:"#"
+    github:"https://github.com/nsrathour/AI-SaaS",
+    live:"https://quick-ai-eight-nu.vercel.app/"
   },
 
 
